@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "241055670708",
+    "firebase_url": "https://kitab-17c2e-default-rtdb.firebaseio.com",
+    "project_id": "kitab-17c2e",
+    "storage_bucket": "kitab-17c2e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:241055670708:android:e4ada1be7adb838bd3d2e1",
+        "android_client_info": {
+          "package_name": "com.wonderfood.kitablastversion"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyClkQlpA6QtHcRpAknuc1lI66aw2RRP_jw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
